@@ -17,9 +17,10 @@
 ### 💼 技能栈
 ```
 前端框架: React, Vue, Angular
+后端框架：Python, Nodejs
 样式技术: CSS3, Sass, TailwindCSS
 工具链: Webpack, Vite, Node.js
-其他: TypeScript, JavaScript, HTML5
+其他: TypeScript, JavaScript, HTML5, Redis, Mysql
 ```
 
 ### 🎯 目标
