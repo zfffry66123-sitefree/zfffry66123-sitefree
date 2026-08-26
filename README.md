@@ -38,8 +38,8 @@
 
 ### 📫 联系方式
 - 💻 GitHub: [@zfffry66123-sitefree](https://github.com/zfffry66123-sitefree)
-- 📧 Email: (添加你的邮箱)
-- 🐦 Twitter: (如果有的话)
+- 📧 Email: (zfffry66123@gmail.com)
+- 🐦 Twitter: (~~)
 
 ---
 
